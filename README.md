@@ -4,6 +4,10 @@ Sistema prototipo realizado como proyecto de titulación para centralizar partic
 proyectos, metas POA, evidencias e importaciones de la Facultad de Ciencias
 Administrativas. Usa FastAPI, Next.js, PostgreSQL, MinIO y Docker Compose.
 
+**Resultado:** un prototipo demostrable que ayuda a consolidar información, revisar identidad, contrastar metas POA, gestionar evidencias y generar reportes.
+
+**Explorar:** [Demo local](#cómo-iniciar-el-sistema) · [Pruebas](#cómo-ejecutar-las-pruebas) · [Alcance y límites](#alcance-y-límites)
+
 Las cuentas demo forman parte del
 entregable y permiten recorrer los flujos principales. Un uso institucional en
 producción requiere trabajo adicional de seguridad, operación, observabilidad,
@@ -33,8 +37,8 @@ Los comandos de esta guía están escritos para PowerShell y usan los puertos de
 Clone el repositorio:
 
 ```powershell
-git clone https://github.com/oamr17/sistema-produccion-cientifica-portafolio.git
-Set-Location sistema-produccion-cientifica-portafolio
+git clone https://github.com/oamr17/sistema-control-gestion-produccion-cientifica.git
+Set-Location sistema-control-gestion-produccion-cientifica
 ```
 
 Desde la raíz del clon, cree el archivo local de entorno una sola vez. Si ya existe
